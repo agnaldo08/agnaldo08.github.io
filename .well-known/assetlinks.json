@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.agnaldo08.carnes",
+      "sha256_cert_fingerprints": [
+        "7F:DD:16:08:DD:1D:DB:6C:1D:4C:FF:07:35:A0:FE:22:5C:DF:89:4C:28:29:5A:8B:D0:3D:90:0F:E0:A7:3D:7F"
+      ]
+    }
+  }
+]
